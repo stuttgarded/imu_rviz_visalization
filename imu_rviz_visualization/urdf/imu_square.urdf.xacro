@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<robot name="imu_visual">
+
+  <!-- The visual link that moves with the IMU transform -->
+  <link name="imu_link">
+    <visual>
+      <geometry>
+        <box size="0.1 0.1 0.05"/>  <!-- Adjust size as needed -->
+      </geometry>
+      <material name="green">
+        <color rgba="0.0 1.0 0.0 0.8"/>
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <box size="0.1 0.1 0.05"/>
+      </geometry>
+    </collision>
+  </link>
+
+</robot>
